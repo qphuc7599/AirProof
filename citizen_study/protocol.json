@@ -1,0 +1,17 @@
+{
+ "S1":{"oracle":1},
+ "S2":{"estimated":null,"plume090":0.9,"plume075":0.75,"plume050":0.5,"hidden":1},
+ "joint_seeds":[6251300,6251301,6251302,6251303,6251304,6251305,6251306,6251307,6251308,6251309,6251310,6251311],
+ "historical":"Retrospective joint clean and negative bias. Registered transport replay and selection hash must match both. Same selected records and lag clock for c,d. No records or arrival map for a,b.",
+ "arms":{"a":"open-loop, initialized at constant 12 at t=0 then F*x+u at t=1..677. Estimated condition starts at public t=47.","b":"station-weather center, zero records. Huber scale multiplies no data term.","c":"station-weather center, selected citizens, archived AP if verified in S1","d":"center a, selected citizens. F*m_prev+u-m=0, verified before replacing roundoff by zero."},
+ "dynamics":"Same F,u for all arms in a condition. Exact synthetic F=0.90*(I-0.08L); forcing biases multiply only u-1.2 by 0.90/0.75/0.50 from epoch 1. Other mechanisms fixed.",
+ "estimated":"On causal station-only public maps t=0..47, demean each cell. Pooled nonnegative least squares on lagged self and reflecting four-neighbour mean. Shrink sum to <=0.98, fix u=max(0,mean-F*mean). No simulator coefficients or forcing as inputs. No refitting. Current stations continue to b,c.",
+ "hidden":"Inject +4 per epoch on rows and columns 14..17 for t in [336,360), propagated by F. Unannounced to all. Add to truth and sensor measurements before clipping, stations see propagated changes. Input u unchanged. Separately score 384 active cell-hours and complement.",
+ "scoring":"All 638976 cell-hours [48,672), no imputation. Missing arrivals unavailable. Invalid support fails. Event truth >= linear q95 of all prefix truth cells, detected if estimate >= same threshold, evaluator only. Recall TP/P, FPR FP/N, missing denominator null. RMSE sqrt(SSE/n) per world. Immutable live and lag-6 reconstruction separate.",
+ "inference":"World-mean differences c-b,c-a,d-a; paired two-sided 95% Student t with 11 df, descriptive. Negative RMSE difference and positive recall difference favor first arm. No pooling across conditions. Numerical failures retained and flagged.",
+ "S3_seeds":[2037148260,2037148261,2037148262,2037148263,2037148264,2037148265,2037148266,2037148267,2037148268,2037148269,2037148270,2037148271],
+ "S3":"Fresh clean worlds. Reuse locked stress manifest, all 672 acquisitions including prefix for solver, score [48,672). AP with 512,1024,2048 bytes plus same 1024 execution dropping all citizen records immediately before estimation. Keep all 16 station series, weather, reference and dynamics. 512 and dropped 1024 must be identical. Also report bare public reference.",
+ "primary":"Mean paired reconstructed RMSE(1024 with) minus RMSE(1024 dropped). H0 mean >=0, H1 mean <0. One-sided paired t, alpha 0.05, success if upper 95% t bound <0 and p<0.05, all 12 pairs valid, 512 equivalence, no primary solver failures. Two-sided 95% t CI and exact sign test descriptive only. All other contrasts descriptive.",
+ "failure":"No replacement or optional stopping. Retain numerical failures. Resume missing jobs only on matching identity. Incomplete or zero-variance primary gives no decision. Code corrections require a separate documented version and all affected jobs.",
+ "smoke_seed":2037148259
+}
