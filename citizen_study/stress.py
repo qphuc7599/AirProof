@@ -35,7 +35,7 @@ cases = {
     for c in v.stress_matrix()
     if c.name in ("baseline", "bandwidth_512", "bandwidth_2048")
 }
-out = HERE / "evidence" / "S3"
+out = HERE / "evidence" / "S3_corrected"
 
 
 def predict(public, ops, refs, records, arrivals, side):
@@ -67,6 +67,16 @@ def predict(public, ops, refs, records, arrivals, side):
         "incorrect record count",
     )
     return (ans.live[: len(public)], ans.reconstructed[: len(public)]), d["solver_failure_rate"]
+
+
+def aligned(truth, pair):
+    check(all(a.shape == truth.shape for a in pair), "full clocks required")
+    scores = evaluate(truth, tuple(a[48:] for a in pair))
+    for name, a in zip(("live", "reconstructed"), pair, strict=True):
+        check(scores[name]["prediction"] == digest(a[48:672]), "prediction clock")
+        reference = v.prediction_metrics(truth[48:], a[48:], np.repeat(np.arange(4), 256))
+        check(abs(scores[name]["rmse"] - reference["rmse"]) < 1e-10, "score clock")
+    return scores
 
 
 def run(seed, smoke=False):
@@ -133,7 +143,7 @@ def run(seed, smoke=False):
                     used=len(records),
                     stations=len(refs),
                     failure_rate=rate,
-                    metrics=evaluate(world.truth, pair),
+                    metrics=aligned(world.truth, pair),
                 )
             elif name == "1024":
                 original = v.score_case(
@@ -149,7 +159,7 @@ def run(seed, smoke=False):
         del tr
     if smoke:
         return
-    rows["public"] = dict(used=0, failure_rate=0.0, metrics=evaluate(world.truth, (public, public)))
+    rows["public"] = dict(used=0, failure_rate=0.0, metrics=aligned(world.truth, (public, public)))
     return dict(
         seed=seed,
         truth=digest(world.truth),
@@ -184,6 +194,7 @@ if __name__ == "__main__":
             for f in [
                 "common.py",
                 "stress.py",
+                "CORRECTION.md",
                 "scoring.py",
                 "protocol.json",
                 "stress_history.json",
