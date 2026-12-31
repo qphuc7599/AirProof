@@ -1,0 +1,116 @@
+{
+  "arms": {
+    "e": {
+      "failure_rate": 0.0,
+      "metrics": {
+        "live": {
+          "events": 47632,
+          "fp": 91,
+          "fpr": 0.00015388673935983117,
+          "n": 638976,
+          "prediction": "a3dbd9f575f4f31486abcefb24fc751c4d864052ecce73845979cbeee6a12169",
+          "recall": 0.8951965065502183,
+          "rmse": 0.6781527070803144,
+          "sse": 293859.37175665033,
+          "threshold": 43.17649272550765,
+          "tp": 42640
+        },
+        "reconstructed": {
+          "events": 47632,
+          "fp": 91,
+          "fpr": 0.00015388673935983117,
+          "n": 638976,
+          "prediction": "a3dbd9f575f4f31486abcefb24fc751c4d864052ecce73845979cbeee6a12169",
+          "recall": 0.8951965065502183,
+          "rmse": 0.6781527070803144,
+          "sse": 293859.37175665033,
+          "threshold": 43.17649272550765,
+          "tp": 42640
+        }
+      },
+      "used": 0
+    },
+    "f": {
+      "failure_rate": 0.0,
+      "max_kkt": 9.999445436947862e-08,
+      "metrics": {
+        "live": {
+          "events": 47632,
+          "fp": 35,
+          "fpr": 5.9187207446088906e-05,
+          "n": 638976,
+          "prediction": "c0cd27aee3a91a4acdc7d6c856e5fc7b842bf9f039cd853f2d87e28e8179351e",
+          "recall": 0.8782751091703057,
+          "rmse": 0.7041928250668072,
+          "sse": 316860.2334846529,
+          "threshold": 43.17649272550765,
+          "tp": 41834
+        },
+        "reconstructed": {
+          "events": 47632,
+          "fp": 75,
+          "fpr": 0.0001268297302416191,
+          "n": 638976,
+          "prediction": "004a377c775615490aa10b1744c6540491336dd1f3890d153223f5143cb19f25",
+          "recall": 0.8925302317769567,
+          "rmse": 0.6729489275094594,
+          "sse": 289366.83687787125,
+          "threshold": 43.17649272550765,
+          "tp": 42513
+        }
+      },
+      "peak": 0.4832525010311173,
+      "residual_max": 0.9726144188344676,
+      "used": 0
+    },
+    "g": {
+      "failure_rate": 0.0,
+      "max_kkt": 3.5255811592360686e-07,
+      "metrics": {
+        "live": {
+          "events": 47632,
+          "fp": 113,
+          "fpr": 0.00019109012689737275,
+          "n": 638976,
+          "prediction": "3d36d307fa62706bd590c7c297dbcea777d5efd310aeeb5a7d4036b7b46841b1",
+          "recall": 0.8908506886126973,
+          "rmse": 0.710462540145683,
+          "sse": 322527.6222187109,
+          "threshold": 43.17649272550765,
+          "tp": 42433
+        },
+        "reconstructed": {
+          "events": 47632,
+          "fp": 189,
+          "fpr": 0.00031961092020888014,
+          "n": 638976,
+          "prediction": "34ff787b967f8720344926e3e2ded5ac55bbddb38d9724a9a51bf3c84dfdb38a",
+          "recall": 0.9081079946254619,
+          "rmse": 0.6805633406308259,
+          "sse": 295952.25233511213,
+          "threshold": 43.17649272550765,
+          "tp": 43255
+        }
+      },
+      "peak": 3.0195560004502457,
+      "residual_max": 0.9726144188344676,
+      "used": 100506
+    }
+  },
+  "condition": "plume090",
+  "forcing": "64a6fc3300133427619c3315a08993d6bae1987741759d76a3c80337c26fc8fd",
+  "lock": "4108e35971a0627a285a6d6c3320b9a127a669d68c0e22bd9df624807971348c",
+  "public": "80a8d3d0fafdb3876b9362f1f5dbc438418fe7c2e2ad11283f9bf07816719e21",
+  "readings": {
+    "severe_clean": "3f70b9a100a96ec5c9340a8b11c2a34efd291372a6467cb91750499810bcb828",
+    "severe_hotspot": "15120f315808963aad4a4b11b5c793f442726d8986826aacf2c295da05a94753"
+  },
+  "reference": "60a7e840d8209c0059fd2d0002673e211cb15cc01ead283aa71b4c93f23e71dd",
+  "reused": "88b58ca062357d6b2fdb5468eb94f25ce299fc10af662b4098dac77fe3a12f7c",
+  "seconds": 74.53019399999175,
+  "seed": 6251303,
+  "selected_hash": "8706877c3fd1562445650de1c876f502804d579e487173fb0b332551034836ce",
+  "trace": "735e85a3ba3800b383e390fc4ca118e927784744c01a680dc1292554f1c94cfd",
+  "transition": "dffeb81302cacaf5929c8e2179cf2e871d8b6971efb055e0ad5c09ea6bf4b39a",
+  "world": "85d4eec99414c76ecadaab395b142ca1d06963ac0eedeae6eb734accf16c2853"
+}

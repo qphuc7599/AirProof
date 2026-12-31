@@ -1,0 +1,116 @@
+{
+  "arms": {
+    "e": {
+      "failure_rate": 0.0,
+      "metrics": {
+        "live": {
+          "events": 47944,
+          "fp": 2,
+          "fpr": 3.383911531016933e-06,
+          "n": 638976,
+          "prediction": "89a9275f314219708169d857c8274bb71367df2bf236c9c6d5f776a7371a5ec6",
+          "recall": 0.7268897046554313,
+          "rmse": 1.1725787102575802,
+          "sse": 878554.19290786,
+          "threshold": 44.368679750028406,
+          "tp": 34850
+        },
+        "reconstructed": {
+          "events": 47944,
+          "fp": 2,
+          "fpr": 3.383911531016933e-06,
+          "n": 638976,
+          "prediction": "89a9275f314219708169d857c8274bb71367df2bf236c9c6d5f776a7371a5ec6",
+          "recall": 0.7268897046554313,
+          "rmse": 1.1725787102575802,
+          "sse": 878554.19290786,
+          "threshold": 44.368679750028406,
+          "tp": 34850
+        }
+      },
+      "used": 0
+    },
+    "f": {
+      "failure_rate": 0.0,
+      "max_kkt": 9.965195737343668e-08,
+      "metrics": {
+        "live": {
+          "events": 47944,
+          "fp": 0,
+          "fpr": 0.0,
+          "n": 638976,
+          "prediction": "2786bc008284123560c894aa7bb3b5a09adc8f8498c28cc7bc8f8051b4ae3148",
+          "recall": 0.6808359753045219,
+          "rmse": 1.3062354747399736,
+          "sse": 1090253.5127580245,
+          "threshold": 44.368679750028406,
+          "tp": 32642
+        },
+        "reconstructed": {
+          "events": 47944,
+          "fp": 0,
+          "fpr": 0.0,
+          "n": 638976,
+          "prediction": "c95aa3307b26a0fff077d734201a8cdb06a05d0e0d877cf3889f4c453fde1df6",
+          "recall": 0.7186926414149841,
+          "rmse": 1.1881387061551179,
+          "sse": 902025.5406898274,
+          "threshold": 44.368679750028406,
+          "tp": 34457
+        }
+      },
+      "peak": 0.6871281012997059,
+      "residual_max": 1.2764765506348255,
+      "used": 0
+    },
+    "g": {
+      "failure_rate": 0.0,
+      "max_kkt": 5.030181304821468e-07,
+      "metrics": {
+        "live": {
+          "events": 47944,
+          "fp": 10,
+          "fpr": 1.6919557655084665e-05,
+          "n": 638976,
+          "prediction": "dbd8ae03debceb261aa08166663d93209f07629a5f6cf258ee28f613e7ffdb25",
+          "recall": 0.7155639913232104,
+          "rmse": 1.239487328333969,
+          "sse": 981677.2550151164,
+          "threshold": 44.368679750028406,
+          "tp": 34307
+        },
+        "reconstructed": {
+          "events": 47944,
+          "fp": 18,
+          "fpr": 3.04552037791524e-05,
+          "n": 638976,
+          "prediction": "13f3355f63277cba3f1b378d31c2df87ac44d0752b6772a8e4144ff6e3b0e0d6",
+          "recall": 0.7644960787585516,
+          "rmse": 1.1049692413956662,
+          "sse": 780162.2356425122,
+          "threshold": 44.368679750028406,
+          "tp": 36653
+        }
+      },
+      "peak": 4.032437010984914,
+      "residual_max": 1.2764765506348255,
+      "used": 100712
+    }
+  },
+  "condition": "plume075",
+  "forcing": "29db9e51d8bf94dd27d4b7df2c5f576b0bd61e015bf732f10f8b67c2c4ceb700",
+  "lock": "4108e35971a0627a285a6d6c3320b9a127a669d68c0e22bd9df624807971348c",
+  "public": "c08d5b5ba215524c33f17d86f1bf17e46379628ac88bd8918ca6f05ee7b6a77c",
+  "readings": {
+    "severe_clean": "857bea6b3159827f1a4cf384f18bb6d0776efc3380796ea5587390f37fe59ac6",
+    "severe_hotspot": "0f8cb5b90b08beb2aa3d884539c6e70c55f3bf505d084ee4c7ff2b1b7093833a"
+  },
+  "reference": "de7bcfe04293421bb4b55f07c6856e917d8b5864decb96b6dd7244cdaf90f4f4",
+  "reused": "4e16e7a2cc2cbb88dfec08e25e0e095b5cafe5089d636a85239472b9d962289b",
+  "seconds": 105.4798063999915,
+  "seed": 6251311,
+  "selected_hash": "e66f7c3270966146f07db0bd03071c76a8328f71e9c049b2bc6c838089ac5a0d",
+  "trace": "c0ad4e91255477bca88cb99b2eff3d836512c2d3116dad5456de41eaf0c6cb8b",
+  "transition": "dffeb81302cacaf5929c8e2179cf2e871d8b6971efb055e0ad5c09ea6bf4b39a",
+  "world": "91d69f76c2d91a3b01392a4a4447929eae423fdb295b9f6268162393835da0e9"
+}

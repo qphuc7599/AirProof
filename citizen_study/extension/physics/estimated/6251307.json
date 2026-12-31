@@ -1,0 +1,116 @@
+{
+  "arms": {
+    "e": {
+      "failure_rate": 0.0,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 25,
+          "fpr": 4.2283083553064425e-05,
+          "n": 638976,
+          "prediction": "4482f84dc73150ea6ff5cdf0af010988d3448ed87831fee7103bf3be87ec20db",
+          "recall": 0.060348259748968,
+          "rmse": 3.8721117458845336,
+          "sse": 9580326.5111173,
+          "threshold": 41.41543023972799,
+          "tp": 2880
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 25,
+          "fpr": 4.2283083553064425e-05,
+          "n": 638976,
+          "prediction": "4482f84dc73150ea6ff5cdf0af010988d3448ed87831fee7103bf3be87ec20db",
+          "recall": 0.060348259748968,
+          "rmse": 3.8721117458845336,
+          "sse": 9580326.5111173,
+          "threshold": 41.41543023972799,
+          "tp": 2880
+        }
+      },
+      "used": 0
+    },
+    "f": {
+      "failure_rate": 0.0,
+      "max_kkt": 9.998790362342191e-08,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 18,
+          "fpr": 3.0443820158206384e-05,
+          "n": 638976,
+          "prediction": "41f0b15244d60e860db596dc596bbcc58c03eceb327a6b2fbef0324d19486229",
+          "recall": 0.043962030886574605,
+          "rmse": 4.527076601698633,
+          "sse": 13095444.148195205,
+          "threshold": 41.41543023972799,
+          "tp": 2098
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 22,
+          "fpr": 3.720911352669669e-05,
+          "n": 638976,
+          "prediction": "ceddad8e6702059b7f03ecd95d88ab19f32de304e2d791b7367576229e19ad08",
+          "recall": 0.05525637533264883,
+          "rmse": 3.989174163025966,
+          "sse": 10168351.28713548,
+          "threshold": 41.41543023972799,
+          "tp": 2637
+        }
+      },
+      "peak": 2.304059605770128,
+      "residual_max": 3.8370374121951656,
+      "used": 0
+    },
+    "g": {
+      "failure_rate": 0.0,
+      "max_kkt": 8.413163481435504e-07,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 20,
+          "fpr": 3.382646684245154e-05,
+          "n": 638976,
+          "prediction": "5afdb4f2b0a8c298e70c12476c2cdfeb4a9bf68262a52f9023be407b925c6f36",
+          "recall": 0.06311422165412904,
+          "rmse": 4.219925451472269,
+          "sse": 11378738.164913831,
+          "threshold": 41.41543023972799,
+          "tp": 3012
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 25,
+          "fpr": 4.2283083553064425e-05,
+          "n": 638976,
+          "prediction": "24f08b167548e86c274bcf801ccd0928fdfe0a819cf76f6200edd7cbf783cebf",
+          "recall": 0.10590281415669593,
+          "rmse": 3.53587053495326,
+          "sse": 7988721.043997909,
+          "threshold": 41.41543023972799,
+          "tp": 5054
+        }
+      },
+      "peak": 8.0,
+      "residual_max": 3.8370374121951656,
+      "used": 99376
+    }
+  },
+  "condition": "estimated",
+  "forcing": "395809ce6f503fded7715157d618310738737df9e3995efeb3c3b30649fd488e",
+  "lock": "4108e35971a0627a285a6d6c3320b9a127a669d68c0e22bd9df624807971348c",
+  "public": "744ca209ac2b7e409fbfd54606ee2fd70fcfecbb2107ea2ee5afcda0f63a8b5f",
+  "readings": {
+    "severe_clean": "ec2a619b5b0cac0e49001d2fda6000680c64f14ef4e37cceed3bf08f41f8a673",
+    "severe_hotspot": "77400bb6806ca7c64395be2089ffba480ae3ac393023e1aeb94011d2b3316ed9"
+  },
+  "reference": "84a004ac90fb086cb7cfa655d3e61b0debdffc0daafbdcd0ae3a4e91fce99572",
+  "reused": "c7a3270d453e1db742df6eb6b28fd5c104c67fcb2cd1e4f9952542dd9e680ce4",
+  "seconds": 111.30067560001044,
+  "seed": 6251307,
+  "selected_hash": "f376ff0ecb3248d4b8b54518ba7934eec30bffe88ffbf46aacd4962abbfbfeaa",
+  "trace": "6a3ca452019c254f6087cfe99a00065b2acb96a0f45cdddd0beced4a657a7127",
+  "transition": "85303e8eb70107f916c04f28d3c337749d7f4262f44cdd50dba505d847c48c8c",
+  "world": "acd4d4a8d26eaf4b08d0fd0e45182e57468a4a75bc22062cc1eda395202748fc"
+}

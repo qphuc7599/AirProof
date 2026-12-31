@@ -1,0 +1,311 @@
+{
+  "arms": {
+    "a": {
+      "failure_rate": 0.0,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 16930,
+          "fpr": 0.028634104182135228,
+          "n": 638976,
+          "prediction": "6ab7c3cc7e7e3ccfba308069afcde5014ff70939ab0503261d2c6aa6e769153c",
+          "recall": 1.0,
+          "rmse": 1.4505555204421956,
+          "sse": 1344476.633457096,
+          "threshold": 41.41543023972799,
+          "tp": 47723
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 16930,
+          "fpr": 0.028634104182135228,
+          "n": 638976,
+          "prediction": "6ab7c3cc7e7e3ccfba308069afcde5014ff70939ab0503261d2c6aa6e769153c",
+          "recall": 1.0,
+          "rmse": 1.4505555204421956,
+          "sse": 1344476.633457096,
+          "threshold": 41.41543023972799,
+          "tp": 47723
+        }
+      },
+      "used": 0
+    },
+    "b": {
+      "failure_rate": 0.0,
+      "max_kkt": 9.972207517389142e-08,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 2464,
+          "fpr": 0.00416742071499003,
+          "n": 638976,
+          "prediction": "4901dfc864e22c338fceb13a77e74a8b847a51484d39d7610b7989221a29ecaf",
+          "recall": 0.652620329820003,
+          "rmse": 1.8785216010648123,
+          "sse": 2254846.2439795444,
+          "threshold": 41.41543023972799,
+          "tp": 31145
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 2375,
+          "fpr": 0.0040168929375411205,
+          "n": 638976,
+          "prediction": "1be23a2e8ad06e681965e82b404fc2e34484c25948ed0fd10b7b755107dce86e",
+          "recall": 0.5952475745447687,
+          "rmse": 1.9862598797884303,
+          "sse": 2520906.2046470772,
+          "threshold": 41.41543023972799,
+          "tp": 28407
+        }
+      },
+      "peak": 1.4420149595983602,
+      "residual_max": 2.982946663893756,
+      "used": 0
+    },
+    "c": {
+      "failure_rate": 0.0,
+      "max_kkt": 5.828430147403196e-07,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 2113,
+          "fpr": 0.003573766221905005,
+          "n": 638976,
+          "prediction": "baccdf8f75896337b9140df443bab195714df9cce3e4a41dc6a9c6e372f6b5a4",
+          "recall": 0.6897722272279614,
+          "rmse": 1.743582788695537,
+          "sse": 1942538.7593789757,
+          "threshold": 41.41543023972799,
+          "tp": 32918
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 1872,
+          "fpr": 0.003166157296453464,
+          "n": 638976,
+          "prediction": "8890eb43e994c34d1c66349929e335d447d89f4940bc91548fc593cb636d6700",
+          "recall": 0.6659681914380906,
+          "rmse": 1.755627531627318,
+          "sse": 1969469.7375744877,
+          "threshold": 41.41543023972799,
+          "tp": 31782
+        }
+      },
+      "peak": 6.313160481893831,
+      "residual_max": 2.982946663893756,
+      "used": 99376
+    },
+    "c_negative": {
+      "failure_rate": 0.0,
+      "max_kkt": 7.174870044757142e-07,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 1961,
+          "fpr": 0.0033166850739023736,
+          "n": 638976,
+          "prediction": "6ad15cd007329fbe3025aa9f05a97496469c4b901836ce76cda4aff476ac76e4",
+          "recall": 0.6802170861010415,
+          "rmse": 1.7707214141684327,
+          "sse": 2003480.0637901458,
+          "threshold": 41.41543023972799,
+          "tp": 32462
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 1687,
+          "fpr": 0.0028532624781607875,
+          "n": 638976,
+          "prediction": "45fa13ae9e219c3a81b63cfb700a0ef7f32c4b517aa694cac0462bdca5b85b6d",
+          "recall": 0.6493305114934099,
+          "rmse": 1.8052404110924185,
+          "sse": 2082354.3764058743,
+          "threshold": 41.41543023972799,
+          "tp": 30988
+        }
+      },
+      "peak": 6.43890295612751,
+      "residual_max": 2.982946663893756,
+      "used": 99376
+    },
+    "d": {
+      "failure_rate": 0.0,
+      "max_kkt": 3.954606997425003e-07,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 15307,
+          "fpr": 0.025889086397870284,
+          "n": 638976,
+          "prediction": "fbbce13929433ca2a0b26249acd565f9c2c0740fd2865fb54dc2008d17d92f72",
+          "recall": 0.9999371372294281,
+          "rmse": 1.3451038745945756,
+          "sse": 1156102.1096677254,
+          "threshold": 41.41543023972799,
+          "tp": 47720
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 14345,
+          "fpr": 0.024262033342748367,
+          "n": 638976,
+          "prediction": "6c15c24b3d808db0a5139c8ed3a54e076ebb81560237aab1b2ca33418af4a95f",
+          "recall": 0.999853320201999,
+          "rmse": 1.2844756158531456,
+          "sse": 1054232.1942713365,
+          "threshold": 41.41543023972799,
+          "tp": 47716
+        }
+      },
+      "peak": 4.4272657702328075,
+      "residual_max": 0.0,
+      "used": 99376
+    },
+    "d_negative": {
+      "failure_rate": 0.0,
+      "max_kkt": 7.84236376838443e-07,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 15022,
+          "fpr": 0.025407059245365352,
+          "n": 638976,
+          "prediction": "3e75cdceb2f38ab0c9a183ff064f023735c672e2a53f4fb2cf0a2b5121705c2c",
+          "recall": 0.999706640403998,
+          "rmse": 1.3451081312907183,
+          "sse": 1156109.4268471203,
+          "threshold": 41.41543023972799,
+          "tp": 47709
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 13922,
+          "fpr": 0.023546603569030516,
+          "n": 638976,
+          "prediction": "34a3642ba3b92fdc10a86fdd06925d2f2dee2507e9a5a825ef590c9e82a632dd",
+          "recall": 0.9994342350648534,
+          "rmse": 1.2892650521168376,
+          "sse": 1062108.702470692,
+          "threshold": 41.41543023972799,
+          "tp": 47696
+        }
+      },
+      "peak": 6.075274423798387,
+      "residual_max": 0.0,
+      "used": 99376
+    },
+    "e": {
+      "failure_rate": 0.0,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 4824,
+          "fpr": 0.008158943802399312,
+          "n": 638976,
+          "prediction": "6a2f6a3940326888ee8add5665bde5481cfcf71c89bbdf449f89cc712956da25",
+          "recall": 0.9976531232319846,
+          "rmse": 0.6701729979078159,
+          "sse": 286984.4711483839,
+          "threshold": 41.41543023972799,
+          "tp": 47611
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 4824,
+          "fpr": 0.008158943802399312,
+          "n": 638976,
+          "prediction": "6a2f6a3940326888ee8add5665bde5481cfcf71c89bbdf449f89cc712956da25",
+          "recall": 0.9976531232319846,
+          "rmse": 0.6701729979078159,
+          "sse": 286984.4711483839,
+          "threshold": 41.41543023972799,
+          "tp": 47611
+        }
+      },
+      "used": 0
+    },
+    "f": {
+      "failure_rate": 0.0,
+      "max_kkt": 9.99212858010523e-08,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 5568,
+          "fpr": 0.00941728836893851,
+          "n": 638976,
+          "prediction": "5a5cbcbaf279dd98086d14c21115068ee01821c134924d8ef66f8552b22f4338",
+          "recall": 0.9986589275611341,
+          "rmse": 0.6914057358898285,
+          "sse": 305457.29574064707,
+          "threshold": 41.41543023972799,
+          "tp": 47659
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 4921,
+          "fpr": 0.008323002166585202,
+          "n": 638976,
+          "prediction": "10f29a72345930673870925e3785ee0b998688db3565b2daba2b69afcad08fd0",
+          "recall": 0.9979255285711293,
+          "rmse": 0.6642151366645617,
+          "sse": 281904.5484658454,
+          "threshold": 41.41543023972799,
+          "tp": 47624
+        }
+      },
+      "peak": 0.39450469490637374,
+      "residual_max": 0.7755210636649181,
+      "used": 0
+    },
+    "g": {
+      "failure_rate": 0.0,
+      "max_kkt": 4.637778436844542e-07,
+      "metrics": {
+        "live": {
+          "events": 47723,
+          "fp": 5093,
+          "fpr": 0.008613909781430285,
+          "n": 638976,
+          "prediction": "347afa919df2bc72e13384db3b03ddf30e7d3ad020e1c31b0ae2eace0576330e",
+          "recall": 0.9973178551222681,
+          "rmse": 0.6888763374074912,
+          "sse": 303226.44945073646,
+          "threshold": 41.41543023972799,
+          "tp": 47595
+        },
+        "reconstructed": {
+          "events": 47723,
+          "fp": 4339,
+          "fpr": 0.007338651981469862,
+          "n": 638976,
+          "prediction": "7f91e02b9ffcd1b5af47ebd710f70421b2cab209c2fd1597843d47203aedb4d0",
+          "recall": 0.9954110177482556,
+          "rmse": 0.6604796739818575,
+          "sse": 278742.67283429863,
+          "threshold": 41.41543023972799,
+          "tp": 47504
+        }
+      },
+      "peak": 3.3032067411866066,
+      "residual_max": 0.7755210636649181,
+      "used": 99376
+    }
+  },
+  "condition": "plus010",
+  "forcing": "d5844f3ad7891c07845ec0dca0b3b9c39f55855793bb10c1b4a8df4092238ea9",
+  "lock": "4108e35971a0627a285a6d6c3320b9a127a669d68c0e22bd9df624807971348c",
+  "public": "744ca209ac2b7e409fbfd54606ee2fd70fcfecbb2107ea2ee5afcda0f63a8b5f",
+  "readings": {
+    "severe_clean": "ec2a619b5b0cac0e49001d2fda6000680c64f14ef4e37cceed3bf08f41f8a673",
+    "severe_hotspot": "77400bb6806ca7c64395be2089ffba480ae3ac393023e1aeb94011d2b3316ed9"
+  },
+  "reference": "ebd432d4997a6f0c2f616dab83276d931bdaac02380dc659121c2cd1b5c5ebb9",
+  "reused": null,
+  "seconds": 333.4420509999909,
+  "seed": 6251307,
+  "selected_hash": "f376ff0ecb3248d4b8b54518ba7934eec30bffe88ffbf46aacd4962abbfbfeaa",
+  "trace": "6a3ca452019c254f6087cfe99a00065b2acb96a0f45cdddd0beced4a657a7127",
+  "transition": "dffeb81302cacaf5929c8e2179cf2e871d8b6971efb055e0ad5c09ea6bf4b39a",
+  "world": "acd4d4a8d26eaf4b08d0fd0e45182e57468a4a75bc22062cc1eda395202748fc"
+}

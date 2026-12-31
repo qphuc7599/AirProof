@@ -1,5 +1,7 @@
 # AirProof experimental artifact
 
+**S2 extension.** [Independent hidden-source test and two-sided forcing results](citizen_study/extension/RESULTS.md) and [methods and reproduction](citizen_study/extension/METHODS.md). The internal alarm improved detection in simulation. The bounded concentration estimates still missed the local event.
+
 **Additional paired simulations on this branch** are documented in [citizen_study](citizen_study/README.md), with [findings](citizen_study/RESULTS.md) and the [S3 clock correction](citizen_study/CORRECTION.md). The release description below applies to the historical artifact only.
 
 This repository contains the implementation and final experimental evidence for AirProof: a citizen air-quality evidence pipeline combining **robust digital twins, fairness, delay-tolerant networking, whole-history differential privacy and blockchain accountability**.

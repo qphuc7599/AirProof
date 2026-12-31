@@ -1,5 +1,7 @@
 # Citizen sensing under matched information
 
+**S2 extension.** [Independent hidden-source test and two-sided forcing results](extension/RESULTS.md) and [methods and reproduction](extension/METHODS.md). The internal alarm improved detection in simulation. The bounded concentration estimates still missed the local event.
+
 This branch adds three simulations. [Design](protocol.json) was committed at 1ec63e5 before scoring. [Fresh-world implementation lock](evidence/S3/manifest.json) was pushed at 227dfde before S3. The only valid S3 output is [S3_corrected](evidence/S3_corrected). See [clock correction](CORRECTION.md) and the pre-rerun commit f814199. The original release remains unchanged. Only synthetic evidence is included.
 
 [Numerical findings and caveats](RESULTS.md)

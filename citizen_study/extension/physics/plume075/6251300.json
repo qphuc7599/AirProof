@@ -1,0 +1,116 @@
+{
+  "arms": {
+    "e": {
+      "failure_rate": 0.0,
+      "metrics": {
+        "live": {
+          "events": 47860,
+          "fp": 1,
+          "fpr": 1.691715331677708e-06,
+          "n": 638976,
+          "prediction": "afc0c1db6eda10d23322ed1a04630a9f4c37b8f50f5ef3bbdd67c9116a38fdd6",
+          "recall": 0.7276849143334726,
+          "rmse": 1.1848232672779304,
+          "sse": 896998.4542743406,
+          "threshold": 44.62369973118833,
+          "tp": 34827
+        },
+        "reconstructed": {
+          "events": 47860,
+          "fp": 1,
+          "fpr": 1.691715331677708e-06,
+          "n": 638976,
+          "prediction": "afc0c1db6eda10d23322ed1a04630a9f4c37b8f50f5ef3bbdd67c9116a38fdd6",
+          "recall": 0.7276849143334726,
+          "rmse": 1.1848232672779304,
+          "sse": 896998.4542743406,
+          "threshold": 44.62369973118833,
+          "tp": 34827
+        }
+      },
+      "used": 0
+    },
+    "f": {
+      "failure_rate": 0.0,
+      "max_kkt": 9.986260487981902e-08,
+      "metrics": {
+        "live": {
+          "events": 47860,
+          "fp": 0,
+          "fpr": 0.0,
+          "n": 638976,
+          "prediction": "fcec25f3c968c1ae225d604194150ddc31fbf7f7fe0636656c4c1de0204359c4",
+          "recall": 0.6815085666527372,
+          "rmse": 1.3204989631023878,
+          "sse": 1114193.6406630361,
+          "threshold": 44.62369973118833,
+          "tp": 32617
+        },
+        "reconstructed": {
+          "events": 47860,
+          "fp": 0,
+          "fpr": 0.0,
+          "n": 638976,
+          "prediction": "ede61573221a701bc5126cbb30dd0bcd80abee582da16849247cc836f2ed88b7",
+          "recall": 0.7195361470956958,
+          "rmse": 1.200789851026109,
+          "sse": 921337.1086727561,
+          "threshold": 44.62369973118833,
+          "tp": 34437
+        }
+      },
+      "peak": 0.7079845096517161,
+      "residual_max": 1.2413223277992103,
+      "used": 0
+    },
+    "g": {
+      "failure_rate": 0.0,
+      "max_kkt": 4.8613349479254e-07,
+      "metrics": {
+        "live": {
+          "events": 47860,
+          "fp": 12,
+          "fpr": 2.0300583980132496e-05,
+          "n": 638976,
+          "prediction": "954f2583d9cc3ce2aa176d8ec1ec36a82a1368a67872dad4cfb6115f8fc7b1a8",
+          "recall": 0.7114709569577936,
+          "rmse": 1.2599250120236456,
+          "sse": 1014317.5540897966,
+          "threshold": 44.62369973118833,
+          "tp": 34051
+        },
+        "reconstructed": {
+          "events": 47860,
+          "fp": 21,
+          "fpr": 3.5526021965231864e-05,
+          "n": 638976,
+          "prediction": "7abb570ca0d13c81b706aa8968ddd9c1818c186eb9de4cc561e31618be31cbf5",
+          "recall": 0.7610321771834517,
+          "rmse": 1.1221609706057556,
+          "sse": 804627.4889987392,
+          "threshold": 44.62369973118833,
+          "tp": 36423
+        }
+      },
+      "peak": 3.6786502549152473,
+      "residual_max": 1.2413223277992103,
+      "used": 99450
+    }
+  },
+  "condition": "plume075",
+  "forcing": "4f41c9cec3d5a299b4481bd0e8f0a1dd11f2eaa91f9d8930cdafac621be2c648",
+  "lock": "4108e35971a0627a285a6d6c3320b9a127a669d68c0e22bd9df624807971348c",
+  "public": "46be96dcd9428d3ce0a1fe47ba07519cda6416498bc2671e6fbf033de1b1c4a7",
+  "readings": {
+    "severe_clean": "297f993034391bc221844ce171f869ba0104f12458fa91c8ea63967c9c931fca",
+    "severe_hotspot": "7c7ffa3e5daa13a2de6ee344cfd74e971b7b193649516e14983ed7b2e073c820"
+  },
+  "reference": "64a2b462d4677390e8c1c4bdcfbffe5f1c1f88df37738edee0b38e5868a8daca",
+  "reused": "c09756fd1feb0701f675259b4acba5d65702a32794bd1cda3cb2944fe7250ee7",
+  "seconds": 73.25893810001435,
+  "seed": 6251300,
+  "selected_hash": "e38b5d1e3323279c81ba4c2858a365d4e61418634ba547c2fc9d19436ae2f7f5",
+  "trace": "c33e9005a14e4b018d957937cc27be1bd54ad565dff7118e114fe372eb0f4c02",
+  "transition": "dffeb81302cacaf5929c8e2179cf2e871d8b6971efb055e0ad5c09ea6bf4b39a",
+  "world": "37b475f286ffbc324991c4dd41cd53b247e3af30f33bb2ba691b8cbc8ddeee9e"
+}

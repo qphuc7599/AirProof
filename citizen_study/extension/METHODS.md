@@ -26,6 +26,12 @@ These are local deterministic statements. They do not imply that compromising 20
 4. The monitor reads a completed selection and has no feedback edge to routing, queueing, allocation, public calibration, receipt issuance or audit. Fresh nominal execution checks directional capacities, queue limits, tokens, feasible floors, receipt counts and processing bytes. Only the nominal stream is transported and signed. Counterfactual readings use identical selected support. They are numerical replays, not separately signed receipts. Additional CPU and working memory for the monitor are not communication resources and are not covered by a deployment latency claim.
 5. Selection availability controls entry. Reconstruction of t cannot use readings acquired after t in the monitor, even if delivered before t+6. The underlying fixed-lag twin retains its original open-window smoothing. Live outputs stay immutable.
 
+## One follow-up after the first gate failed
+
+The initial rule increased false alarms under positive bias. After inspecting the first set we fixed one stronger rule before generating any outcomes on 12 additional worlds (commit df1b99c). No threshold search was performed. At least two distinct positive voters must each have a residual greater than 8 + 2.5 × 2.9206699254713433, in addition to all original requirements. The scale is the previously frozen joint numerical scale. It is a design heuristic. It supplies no probability-of-error guarantee. The revised flag is pointwise a subset of the earlier one, so its false positives cannot increase on identical records. It can also lose true positives. The earlier persistence argument additionally needs at least b+2 strong votes to tolerate b replacements. Both rules are evaluated on the second sample using identical support. The initial decision remains failed. No pooled or sequentially adjusted claim is made across the two tests. The second study tests only the newly specified rule on fresh worlds. No further tuning is allowed under this design.
+
+The false-positive gate uses the incremental false-positive rate across all negative grid cell-hours on matched no-source worlds, as registered. It is not a guarantee for the local patch, for any individual user, or for an arbitrary coordinated attack. We also report overall count and off-target burden. A low fraction over the entire grid can still generate significant operational workload.
+
 ## Station update
 
 For known or perturbed dynamics the physical control begins with a field of 12 at epoch zero. For estimated dynamics it starts from the public map at 47 using only the first 48 station epochs for fitting. At each subsequent acquisition epoch, it predicts v = F m(previous)+u. With H selecting the 16 stations and W interpolating on the grid by a Gaussian radial basis (epsilon 2, degree zero, smoothing 0.001), it sets m = max(0,v + 0.25 W(y−Hv)). The gain is fixed. This is an innovation correction, not an optimal Kalman filter. The tail has no observations. The corresponding residual target in the AP solve is F m(previous)+u−m. Setting it to zero after a station update would hide that update. The exact-physics control is still an oracle on physics. The estimated-dynamics condition is a separate feasible proxy. No blanket claim about the best possible forecaster follows.
@@ -47,6 +53,11 @@ python hidden.py 6
 python hidden_analysis.py
 python station_control.py 6
 python station_analysis.py
+python -m pytest -q test_confirmation.py
+python confirmation.py transport 3
+python confirmation.py hidden 4
+python confirmation.py report
+python rule_comparison.py
 python extension_audit.py
 ~~~
 

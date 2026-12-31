@@ -1,0 +1,116 @@
+{
+  "arms": {
+    "e": {
+      "failure_rate": 0.0,
+      "metrics": {
+        "live": {
+          "events": 47455,
+          "fp": 9,
+          "fpr": 1.5215013499098087e-05,
+          "n": 638976,
+          "prediction": "788346dda7c8364ac009a9ce9d3d46360266228f22c0977306eff0de5596969c",
+          "recall": 0.7353703508587083,
+          "rmse": 0.9569650612523085,
+          "sse": 585162.8013133454,
+          "threshold": 37.1112745239758,
+          "tp": 34897
+        },
+        "reconstructed": {
+          "events": 47455,
+          "fp": 9,
+          "fpr": 1.5215013499098087e-05,
+          "n": 638976,
+          "prediction": "788346dda7c8364ac009a9ce9d3d46360266228f22c0977306eff0de5596969c",
+          "recall": 0.7353703508587083,
+          "rmse": 0.9569650612523085,
+          "sse": 585162.8013133454,
+          "threshold": 37.1112745239758,
+          "tp": 34897
+        }
+      },
+      "used": 0
+    },
+    "f": {
+      "failure_rate": 0.0,
+      "max_kkt": 9.999554237416497e-08,
+      "metrics": {
+        "live": {
+          "events": 47455,
+          "fp": 0,
+          "fpr": 0.0,
+          "n": 638976,
+          "prediction": "9032625b5f91c5b6396d2be6ba14437bf5eb9dc90c4c758c504f3916471f7016",
+          "recall": 0.6897692550837635,
+          "rmse": 1.0515320845453093,
+          "sse": 706528.3668918264,
+          "threshold": 37.1112745239758,
+          "tp": 32733
+        },
+        "reconstructed": {
+          "events": 47455,
+          "fp": 3,
+          "fpr": 5.071671166366029e-06,
+          "n": 638976,
+          "prediction": "2c57bbb6568a7537a94c821708e0a7a0013f957c95278f04ce6884947a229f45",
+          "recall": 0.7286692656200611,
+          "rmse": 0.965436436493346,
+          "sse": 595568.7711285223,
+          "threshold": 37.1112745239758,
+          "tp": 34579
+        }
+      },
+      "peak": 0.5806704471184574,
+      "residual_max": 1.1837004633780026,
+      "used": 0
+    },
+    "g": {
+      "failure_rate": 0.0,
+      "max_kkt": 5.295647312886231e-07,
+      "metrics": {
+        "live": {
+          "events": 47455,
+          "fp": 33,
+          "fpr": 5.578838283002632e-05,
+          "n": 638976,
+          "prediction": "52dce3f1edbd1dfcd159bc9470f65e5dfa35dcc82709064fe9f9f06634b03c34",
+          "recall": 0.7285217574544305,
+          "rmse": 0.9885634620946004,
+          "sse": 624444.2279927814,
+          "threshold": 37.1112745239758,
+          "tp": 34572
+        },
+        "reconstructed": {
+          "events": 47455,
+          "fp": 61,
+          "fpr": 0.00010312398038277593,
+          "n": 638976,
+          "prediction": "4f6aa9ad8a6257a88add5ae6b6b9630059095fee50551f12a08ab7f764eb9238",
+          "recall": 0.7749446844378886,
+          "rmse": 0.8874624185125494,
+          "sse": 503250.816640837,
+          "threshold": 37.1112745239758,
+          "tp": 36775
+        }
+      },
+      "peak": 4.13673574653415,
+      "residual_max": 1.1837004633780026,
+      "used": 99944
+    }
+  },
+  "condition": "plume075",
+  "forcing": "1340960b8207e1c16871913b328dc75a989f6ffedab96488511775a6d1fb09ef",
+  "lock": "4108e35971a0627a285a6d6c3320b9a127a669d68c0e22bd9df624807971348c",
+  "public": "f5ad50be6afcc4cda62c8a4436534b0765d6d95668af44b45379ad5517aa6f81",
+  "readings": {
+    "severe_clean": "3ea5ab15447bc97f9ed938fde904905c24ced54699b0af9f56d91c422639c2a4",
+    "severe_hotspot": "53fe1ab42d2a05cbc2897b7dbc1062411d2e3fec093ffdb87e7e143ae7442e9a"
+  },
+  "reference": "f263a25d98dfdcde8e05f7c0662c6c4b3d7c0984e951e04a80e970ac4d2bd1d6",
+  "reused": "ca953eb30be70b89fd512242283ff290358c45ab4403b413c501ca88fc303e71",
+  "seconds": 102.42273900000146,
+  "seed": 6251308,
+  "selected_hash": "18027ecc1a3dde1e6a9959a1a18256a3b42eb4bc1961e9edd8d1c753c50b04bc",
+  "trace": "029f8aacce5ef00b0ec6387a033708f06f355431fec6746e0b69d07dc72213aa",
+  "transition": "dffeb81302cacaf5929c8e2179cf2e871d8b6971efb055e0ad5c09ea6bf4b39a",
+  "world": "c760534c41115e620c234274c9d1ee8d6ae59e7b954fcc39ec35e665a882d698"
+}

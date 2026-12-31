@@ -32,8 +32,8 @@ def verify_ci(values, row):
         close(mu - half, row["low"])
 
 
-def recompute():
-    for stage in ("hidden", "physics", "transport"):
+def check_alarms(D):
+    for stage in ("hidden", "transport"):
         for path, value in read(D / stage / "manifest.json")["files"].items():
             check(sha(ROOT / path) == value, "invalid " + path)
     fresh = read(D / "design.json")["fresh"]
@@ -92,7 +92,83 @@ def recompute():
         ok = ok and upper < 0.002
     ok = ok and not any(s == "absent" or m == "clean" for _, s, m in P["solver_flags"])
     check(ok == P["decision"], "decision")
+    print("Verified 2160 alarm scores, 432 contrasts and decision", P["decision"])
+
+
+def verify_replays():
+    """Match every intervention to the nominal selection and recompute both-rule tables."""
+    limits = dict(max_contact_direction_bytes=1024, max_control_direction_bytes=128,
+                  max_raw_buffer_bytes=18432, max_release_buffer_bytes=6144,
+                  max_live_tokens=4, max_live_copies=4, token_violations=0,
+                  audit_capacity_rejected=0)
+    base = D / "confirmation"
+    expected = {}
+    for stage in (D, base):
+        token = sha(stage / "transport/manifest.json")
+        for seed in read(stage / "design.json")["fresh"]:
+            transport = read(stage / "transport" / f"{seed}.json")
+            m = transport["metrics"]
+            check(transport["seed"] == seed and transport["lock"] == token, "trace lock")
+            check(all(0 <= m[k] <= v for k, v in limits.items()), "transport")
+            check(m["receipt_issued"] == m["audit_terminal_issued"]
+                  and transport["peak_spent"] <= 83200, "receipts or processing")
+            for src in ("hidden", "absent"):
+                for mode in ("clean", "negative", "positive"):
+                    record = read(stage / "hidden" / src / mode / f"{seed}.json")
+                    check(all(record[k] == transport[k] for k in ("seed", "trace", "selected_hash"))
+                          and record["diagnostics"]["used"] == transport["used"], "replay")
+                    if stage != base:
+                        continue
+                    for clock in ("live", "reconstructed"):
+                        scores = record["detections"][clock]
+                        for scope in ("global_grid", "footprint"):
+                            for action in ("alarm", "union"):
+                                for metric in ("tp", "fp", "recall", "fpr", "precision"):
+                                    a, b = [scores[p + action][scope][metric] for p in ("first_", "")]
+                                    if metric in ("tp", "fp"):
+                                        check(b <= a, "non-nested counts")
+                                    delta = b - a if a is not None and b is not None else None
+                                    key = (src, mode, clock, scope, action, metric, str(seed))
+                                    expected[key] = (a, b, delta)
+    groups = defaultdict(list)
+    fields = ("source", "mode", "clock", "scope", "action", "metric")
+    for row in load(base, "rule_pairs"):
+        key = tuple(row[k] for k in fields)
+        vals = expected.pop((*key, row["seed"]))
+        for k, value in zip(("first", "confirmed", "delta"), vals):
+            if value is None:
+                check(row[k] == "", "missing ratio")
+            else:
+                close(row[k], value)
+        groups[key].append(vals)
+    check(not expected and len(groups) == 240, "rule matrix")
+    for row in load(base, "rule_contrasts"):
+        pairs = groups.pop(tuple(row[k] for k in fields))
+        for i, k in enumerate(("first", "confirmed")):
+            observed = [v[i] for v in pairs if v[i] is not None]
+            if observed:
+                close(row[k], mean(observed))
+            else:
+                check(row[k] == "", "empty mean")
+        verify_ci([v[2] for v in pairs if v[2] is not None], row)
+    check(not groups, "missing rule summary")
+    print("Verified 24 nominal transports, 144 replays and 2880 rule pairs.")
+
+
+def recompute():
+    verify_replays()
+    check_alarms(D)
+    check_alarms(D / "confirmation")
+    historical = read(HERE / "protocol.json")
+    check(
+        not set(read(D / "design.json")["fresh"])
+        & set(read(D / "confirmation/design.json")["fresh"]),
+        "cross-stage overlap",
+    )
     q = D / "physics"
+    for path, value in read(q / "manifest.json")["files"].items():
+        check(sha(ROOT / path) == value, "physics source")
+
     rows = load(q, "worlds")
 
     def select(r):
@@ -115,9 +191,7 @@ def recompute():
     for r in load(q, "contrasts"):
         verify_ci(effects[(*select(r), r["name"], r["metric"])], r)
     check(sum(map(len, effects.values())) == 7200, "missing contrasts")
-    print(
-        "Verified 2160 alarm and 2160 physics rows, 432 and 7200 pairs, all intervals and primary decision."
-    )
+    print("Verified 2160 physics rows and 7200 pairs.")
 
 
 if __name__ == "__main__":
