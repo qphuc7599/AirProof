@@ -49,7 +49,7 @@ def audit_history():
 
 
 def audit(stage):
-    p = HERE / "evidence" / stage
+    p = HERE / "evidence" / ("S3_corrected" if stage == "S3" else stage)
     for k, v in read(p / "checksums.json").items():
         check(sha(ROOT / k) == v, k)
 

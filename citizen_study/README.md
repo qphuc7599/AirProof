@@ -1,6 +1,8 @@
 # Citizen sensing under matched information
 
-This branch adds three simulations. [Design](protocol.json) was committed at 1ec63e5 before scoring. [Fresh-world implementation lock](evidence/S3/manifest.json) was pushed at 227dfde before S3. The original release remains unchanged. Only synthetic evidence is included.
+This branch adds three simulations. [Design](protocol.json) was committed at 1ec63e5 before scoring. [Fresh-world implementation lock](evidence/S3/manifest.json) was pushed at 227dfde before S3. The only valid S3 output is [S3_corrected](evidence/S3_corrected). See [clock correction](CORRECTION.md) and the pre-rerun commit f814199. The original release remains unchanged. Only synthetic evidence is included.
+
+[Numerical findings and caveats](RESULTS.md)
 
 ## Which comparison answers which question?
 
@@ -49,14 +51,16 @@ python audit_results.py S1 S2 S3
 python prepare.py ../../airproof-replication
 Set-Location ../../airproof-replication/citizen_study
 python -m pytest -q test_joint.py
+python -m pytest -q test_stress_clock.py
 python stress.py smoke
 python replay.py 2
 python joint.py S1 2
 python analysis.py S1
 python joint.py S2 2
 python analysis.py S2
+python reachability.py
 python stress.py 2
-python analysis.py S3
+python corrected.py
 python audit_results.py S1 S2 S3
 ~~~
 

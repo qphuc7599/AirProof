@@ -1,5 +1,7 @@
 # AirProof experimental artifact
 
+**Additional paired simulations on this branch** are documented in [citizen_study](citizen_study/README.md), with [findings](citizen_study/RESULTS.md) and the [S3 clock correction](citizen_study/CORRECTION.md). The release description below applies to the historical artifact only.
+
 This repository contains the implementation and final experimental evidence for AirProof: a citizen air-quality evidence pipeline combining **robust digital twins, fairness, delay-tolerant networking, whole-history differential privacy and blockchain accountability**.
 
 The archived source and evidence are available in the [final experimental release](https://github.com/qphuc7599/AirProof/releases/tag/evidence-2026-10-17). Source, configurations and compact numerical outputs are stored directly in Git. Four release ZIPs hold the larger saved predictions and model objects, totaling **2.90 GiB**. The [manifest](evidence/manifest.json) binds **1,887 original files** to byte lengths and SHA-256 hashes; identical objects are stored once and restored to their original paths.
