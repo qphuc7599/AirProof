@@ -29,7 +29,7 @@ def prepare(dest):
     shutil.copytree(
         HERE,
         dest / "citizen_study",
-        ignore=shutil.ignore_patterns("evidence", "__pycache__", ".pytest_cache", ".ruff_cache"),
+        ignore=shutil.ignore_patterns("evidence", "extension", "__pycache__", ".pytest_cache", ".ruff_cache"),
     )
     print(dest / "citizen_study")
 
