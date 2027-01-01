@@ -1,0 +1,93 @@
+{
+  "added_fpr": {
+    "absent_clean": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "n_world": 12,
+      "upper95": 0.0
+    },
+    "absent_negative": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "n_world": 12,
+      "upper95": 0.0
+    },
+    "absent_positive": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "n_world": 12,
+      "upper95": 0.0
+    }
+  },
+  "avoided_fp": {
+    "high": 288.80060308841735,
+    "low": 177.8660635782493,
+    "mean": 233.33333333333334,
+    "n_world": 12,
+    "nonzero": 12,
+    "p": 0.000244140625,
+    "wins": 12
+  },
+  "clean_ratio": 1.0,
+  "criteria": {
+    "alarm_recall": false,
+    "attack_precision": null,
+    "clean_rmse": true,
+    "core_complete": true,
+    "delay": null,
+    "field_recall": true,
+    "fpr": true,
+    "local_rmse": true,
+    "precision": null,
+    "signs": true
+  },
+  "gain": {
+    "high": 0.8775548306067322,
+    "low": 0.5464170608692376,
+    "mean": 0.7119859457379849,
+    "n_world": 12,
+    "nonzero": 11,
+    "p": 0.00048828125,
+    "wins": 11
+  },
+  "jobs": 144,
+  "local_ratio": 0.4622500393843853,
+  "measures": {
+    "alarm_recall": {
+      "high": 0.8775548306067322,
+      "low": 0.5464170608692376,
+      "mean": 0.7119859457379849,
+      "n_world": 12
+    },
+    "attack_precision": {
+      "high": null,
+      "low": null,
+      "mean": null,
+      "n_world": 0
+    },
+    "delay": {
+      "high": 8.865096601441376,
+      "low": 5.680357944013168,
+      "mean": 7.2727272727272725,
+      "n_world": 11
+    },
+    "field_recall": {
+      "high": 0.8775548306067322,
+      "low": 0.5464170608692376,
+      "mean": 0.7119859457379849,
+      "n_world": 12
+    },
+    "precision": {
+      "high": 0.9992824054466498,
+      "low": 0.9843041007032343,
+      "mean": 0.991793253074942,
+      "n_world": 11
+    }
+  },
+  "overall": false,
+  "solver_flags": [],
+  "worlds": 12
+}

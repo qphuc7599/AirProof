@@ -1,0 +1,1045 @@
+{
+  "background": "baf852db54869ec0ed8fdbf7aee2f229c513c35edbd3375d550913ba200fe688",
+  "case": "absent_positive",
+  "clocks": {
+    "live": {
+      "fit": [
+        [
+          354,
+          false,
+          -24.436440035163308,
+          5,
+          24,
+          0,
+          16,
+          0.36846825354781043
+        ],
+        [
+          355,
+          false,
+          -27.48078119563373,
+          3,
+          25,
+          0,
+          9,
+          0.7889754426917773
+        ],
+        [
+          356,
+          false,
+          -4.38086334932325,
+          3,
+          25,
+          0,
+          32,
+          0.23646421037865964
+        ],
+        [
+          357,
+          false,
+          -9.157002931126227,
+          3,
+          25,
+          0,
+          32,
+          0.28544391885660486
+        ],
+        [
+          389,
+          false,
+          -3.5420557897142406,
+          5,
+          17,
+          0,
+          32,
+          0.0695413586638568
+        ],
+        [
+          390,
+          false,
+          -7.200537813595706,
+          5,
+          17,
+          0,
+          32,
+          0.045312502648010525
+        ],
+        [
+          391,
+          false,
+          -1.686003231255408,
+          5,
+          17,
+          0,
+          32,
+          0.061731672667547935
+        ],
+        [
+          405,
+          false,
+          -16.47478352590812,
+          5,
+          18,
+          6,
+          5,
+          2.4953886053074243
+        ],
+        [
+          406,
+          false,
+          10.039993380457808,
+          3,
+          17,
+          6,
+          16,
+          1.7725453817991699
+        ],
+        [
+          407,
+          false,
+          -18.08950461181322,
+          3,
+          18,
+          6,
+          7,
+          2.81848764191786
+        ],
+        [
+          484,
+          false,
+          -20.65909535853158,
+          5,
+          19,
+          1,
+          32,
+          0.08649340790594127
+        ],
+        [
+          485,
+          false,
+          -33.070972954958734,
+          5,
+          19,
+          1,
+          32,
+          0.07482958796828573
+        ],
+        [
+          486,
+          false,
+          -182.53295036015587,
+          5,
+          19,
+          1,
+          32,
+          0.09034139542951183
+        ],
+        [
+          487,
+          false,
+          -36.97809176421784,
+          4,
+          18,
+          2,
+          7,
+          0.9197885012717334
+        ],
+        [
+          488,
+          false,
+          -27.992387711892626,
+          5,
+          17,
+          1,
+          7,
+          0.6325978077550445
+        ],
+        [
+          489,
+          false,
+          -26.8531046448931,
+          5,
+          17,
+          1,
+          7,
+          0.7311338506254742
+        ],
+        [
+          490,
+          false,
+          -27.027185869946678,
+          5,
+          18,
+          0,
+          7,
+          0.6278704876152389
+        ],
+        [
+          491,
+          false,
+          -39.06965879095445,
+          5,
+          17,
+          0,
+          9,
+          0.6236973524180589
+        ],
+        [
+          492,
+          false,
+          -1.4074462257324698,
+          5,
+          18,
+          0,
+          9,
+          0.3459660547026694
+        ],
+        [
+          529,
+          false,
+          -35.241532929423215,
+          3,
+          26,
+          23,
+          19,
+          0.6552001355662281
+        ],
+        [
+          530,
+          false,
+          -22.439617902790555,
+          3,
+          26,
+          22,
+          19,
+          1.1238303627471964
+        ]
+      ],
+      "metrics": {
+        "AP": {
+          "digest": "ee9d69b3f95c6dea643637312781abda281c0413a43df44cdb84116b85830f0f",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 3393,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 1920815.777161481,
+            "tp": 37395
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 823.3446852996233,
+            "tp": 0
+          }
+        },
+        "F_alarm": {
+          "digest": "9f734ea456d47331ddb119d18cd17d04015f093a489d64b5d021de47c844f502",
+          "grid": {
+            "events": 48193,
+            "first": 310,
+            "fp": 210,
+            "hours": 67,
+            "n": 638976,
+            "since_event": 310,
+            "sse": null,
+            "tp": 4
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "F_new": {
+          "digest": "fcf4a13bb5ae38354358b26a95e6cae7590f138bb3b61fc0f5fd457eb5d3609f",
+          "grid": {
+            "events": 48193,
+            "first": 310,
+            "fp": 210,
+            "hours": 67,
+            "n": 638976,
+            "since_event": 310,
+            "sse": null,
+            "tp": 3
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "F_union": {
+          "digest": "ab1c7d8083f0a1e8af83754c4b7d132ce82bfacc24a7a867f46fbc66554e27ef",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 3603,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": null,
+            "tp": 37398
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "G": {
+          "digest": "3966eb2219deedfb9765d169609e2635506e4364982205d362aaf35f8e420d9b",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 3393,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 1925146.5495275364,
+            "tp": 37395
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 823.3446852996233,
+            "tp": 0
+          }
+        },
+        "G_alarm": {
+          "digest": "a77f9dc6d133ea3a9e1e24ce0fb3573c00df12606c8588131bf56aa34004e66b",
+          "grid": {
+            "events": 48193,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 638976,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "G_new": {
+          "digest": "a77f9dc6d133ea3a9e1e24ce0fb3573c00df12606c8588131bf56aa34004e66b",
+          "grid": {
+            "events": 48193,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 638976,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "G_physics": {
+          "digest": "b90c48c00b36d4babc29145e04f8bbc334080a80ff5be4e1ab402f475d004112",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 1121,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 156498.22085545346,
+            "tp": 46883
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 68.18838035162469,
+            "tp": 0
+          }
+        },
+        "H": {
+          "digest": "ee9d69b3f95c6dea643637312781abda281c0413a43df44cdb84116b85830f0f",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 3393,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 1920815.777161481,
+            "tp": 37395
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 823.3446852996233,
+            "tp": 0
+          }
+        },
+        "H_alarm": {
+          "digest": "a77f9dc6d133ea3a9e1e24ce0fb3573c00df12606c8588131bf56aa34004e66b",
+          "grid": {
+            "events": 48193,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 638976,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "H_new": {
+          "digest": "a77f9dc6d133ea3a9e1e24ce0fb3573c00df12606c8588131bf56aa34004e66b",
+          "grid": {
+            "events": 48193,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 638976,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "H_physics": {
+          "digest": "baf852db54869ec0ed8fdbf7aee2f229c513c35edbd3375d550913ba200fe688",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 1121,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 150331.27757763572,
+            "tp": 46883
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 68.18838035162469,
+            "tp": 0
+          }
+        },
+        "prior": {
+          "digest": "baf852db54869ec0ed8fdbf7aee2f229c513c35edbd3375d550913ba200fe688",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 1121,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 150331.27757763572,
+            "tp": 46883
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 68.18838035162469,
+            "tp": 0
+          }
+        }
+      }
+    },
+    "reconstructed": {
+      "fit": [
+        [
+          354,
+          false,
+          -24.436440035163308,
+          5,
+          24,
+          0,
+          16,
+          0.36846825354781043
+        ],
+        [
+          355,
+          false,
+          -21.597922715710116,
+          3,
+          26,
+          0,
+          7,
+          0.8576073821662432
+        ],
+        [
+          356,
+          false,
+          -6.633480411375817,
+          3,
+          25,
+          0,
+          32,
+          0.2849727422222213
+        ],
+        [
+          357,
+          false,
+          -10.761456155674962,
+          3,
+          25,
+          0,
+          32,
+          0.27797292415707586
+        ],
+        [
+          389,
+          false,
+          -6.18021388888152,
+          5,
+          17,
+          0,
+          32,
+          0.06795185518409068
+        ],
+        [
+          390,
+          false,
+          -6.402214037555282,
+          5,
+          17,
+          0,
+          32,
+          0.04566087460391403
+        ],
+        [
+          391,
+          false,
+          -0.8929770964778714,
+          5,
+          17,
+          0,
+          32,
+          0.03433848496550931
+        ],
+        [
+          405,
+          false,
+          3.5123185062815185,
+          3,
+          17,
+          6,
+          16,
+          1.5122686180479594
+        ],
+        [
+          406,
+          false,
+          7.499371102423189,
+          3,
+          17,
+          6,
+          16,
+          1.610303177992569
+        ],
+        [
+          407,
+          false,
+          -29.21144852009776,
+          3,
+          18,
+          6,
+          7,
+          2.987458613083187
+        ],
+        [
+          484,
+          false,
+          -20.65909535853158,
+          5,
+          19,
+          1,
+          32,
+          0.08649340790594127
+        ],
+        [
+          485,
+          false,
+          -33.070972954958734,
+          5,
+          19,
+          1,
+          32,
+          0.07482958796828573
+        ],
+        [
+          486,
+          false,
+          -182.53295036015587,
+          5,
+          19,
+          1,
+          32,
+          0.09034139542951183
+        ],
+        [
+          487,
+          false,
+          -36.97809176421784,
+          4,
+          18,
+          2,
+          7,
+          0.9197885012717334
+        ],
+        [
+          488,
+          false,
+          -27.992387711892626,
+          5,
+          17,
+          1,
+          7,
+          0.6325978077550445
+        ],
+        [
+          489,
+          false,
+          -26.8531046448931,
+          5,
+          17,
+          1,
+          7,
+          0.7311338506254742
+        ],
+        [
+          490,
+          false,
+          -27.027185869946678,
+          5,
+          18,
+          0,
+          7,
+          0.6278704876152389
+        ],
+        [
+          491,
+          false,
+          -39.06965879095445,
+          5,
+          17,
+          0,
+          9,
+          0.6236973524180589
+        ],
+        [
+          492,
+          false,
+          -1.4074462257324698,
+          5,
+          18,
+          0,
+          9,
+          0.3459660547026694
+        ],
+        [
+          529,
+          false,
+          -35.241532929423215,
+          3,
+          26,
+          23,
+          19,
+          0.6552001355662281
+        ],
+        [
+          530,
+          false,
+          -22.439617902790555,
+          3,
+          26,
+          22,
+          19,
+          1.1238303627471964
+        ]
+      ],
+      "metrics": {
+        "AP": {
+          "digest": "59148b347f322253fdf62937dcbb5227cfcde44a74afa2d974829462a7d0e30e",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 3520,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 1971070.0295970433,
+            "tp": 37547
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 822.6762253831192,
+            "tp": 0
+          }
+        },
+        "F_alarm": {
+          "digest": "560d33293478dd16770b082d914f5d9ac86c499ce8d3bfcd829443a03cba92a1",
+          "grid": {
+            "events": 48193,
+            "first": 309,
+            "fp": 192,
+            "hours": 66,
+            "n": 638976,
+            "since_event": 309,
+            "sse": null,
+            "tp": 1
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "F_new": {
+          "digest": "560d33293478dd16770b082d914f5d9ac86c499ce8d3bfcd829443a03cba92a1",
+          "grid": {
+            "events": 48193,
+            "first": 309,
+            "fp": 192,
+            "hours": 66,
+            "n": 638976,
+            "since_event": 309,
+            "sse": null,
+            "tp": 1
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "F_union": {
+          "digest": "e114fdb5d520c94552230b8c3427e09554dee77fe947e566578733c6b69103df",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 3712,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": null,
+            "tp": 37548
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "G": {
+          "digest": "d01122fc462884c8ab697992b1e04059bd705d23083b6344941531241a550742",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 3520,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 1973944.9928453935,
+            "tp": 37547
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 822.6762253831192,
+            "tp": 0
+          }
+        },
+        "G_alarm": {
+          "digest": "a77f9dc6d133ea3a9e1e24ce0fb3573c00df12606c8588131bf56aa34004e66b",
+          "grid": {
+            "events": 48193,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 638976,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "G_new": {
+          "digest": "a77f9dc6d133ea3a9e1e24ce0fb3573c00df12606c8588131bf56aa34004e66b",
+          "grid": {
+            "events": 48193,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 638976,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "G_physics": {
+          "digest": "3618ca2421419b01d937848c07c5b24f9241c9f4d32b65324694b128e816f281",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 1121,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 155023.6665611942,
+            "tp": 46883
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 68.18838035162469,
+            "tp": 0
+          }
+        },
+        "H": {
+          "digest": "59148b347f322253fdf62937dcbb5227cfcde44a74afa2d974829462a7d0e30e",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 3520,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 1971070.0295970433,
+            "tp": 37547
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 822.6762253831192,
+            "tp": 0
+          }
+        },
+        "H_alarm": {
+          "digest": "a77f9dc6d133ea3a9e1e24ce0fb3573c00df12606c8588131bf56aa34004e66b",
+          "grid": {
+            "events": 48193,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 638976,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "H_new": {
+          "digest": "a77f9dc6d133ea3a9e1e24ce0fb3573c00df12606c8588131bf56aa34004e66b",
+          "grid": {
+            "events": 48193,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 638976,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": null,
+            "tp": 0
+          }
+        },
+        "H_physics": {
+          "digest": "baf852db54869ec0ed8fdbf7aee2f229c513c35edbd3375d550913ba200fe688",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 1121,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 150331.27757763572,
+            "tp": 46883
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 68.18838035162469,
+            "tp": 0
+          }
+        },
+        "prior": {
+          "digest": "baf852db54869ec0ed8fdbf7aee2f229c513c35edbd3375d550913ba200fe688",
+          "grid": {
+            "events": 48193,
+            "first": 0,
+            "fp": 1121,
+            "hours": 624,
+            "n": 638976,
+            "since_event": 0,
+            "sse": 150331.27757763572,
+            "tp": 46883
+          },
+          "local": {
+            "events": 0,
+            "first": null,
+            "fp": 0,
+            "hours": 0,
+            "n": 384,
+            "since_event": null,
+            "sse": 68.18838035162469,
+            "tp": 0
+          }
+        }
+      }
+    }
+  },
+  "core": "3798663374d480339e9c1c0575410f15f3a8054043ac00c013de0231ee3a9038",
+  "lock": "b9402e4b8cd48626fd1c76f55dd3db1cd1fbf8bc6836f1c310258c240196d8a4",
+  "readings": "007331b7eace3aa4de31debb8fd6f8822ecbe704df538ee8d61cefd7d3200240",
+  "seconds": 4.619361399993068,
+  "seed": 2087365109,
+  "selection": "0fb6c83eafc5ab70759277f33230d53a9677ec73f98b933a14df8d3495620e52",
+  "threshold": 38.23487037882891,
+  "trace": "b4d6ecf58cff1e3246c71d7786961b347a4372480fa1cdd3e675c52cfd341f12",
+  "world": "8c96e3c16dcffc95474624a01c681966088160d1842b1bd1a3bf769e8b9754da"
+}

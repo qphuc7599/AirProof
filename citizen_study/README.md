@@ -1,5 +1,7 @@
 # Citizen sensing under matched information
 
+**Hidden-source concentration study.** [Results and limits](event/RESULTS.md) and [reproduction](event/METHODS.md). On 12 new simulator worlds the separate internal field reached 71.20% mean live local recall. The original AP field stayed unchanged. Delay and precision gates remain open.
+
 **S2 extension.** [Independent hidden-source test and two-sided forcing results](extension/RESULTS.md) and [methods and reproduction](extension/METHODS.md). The internal alarm improved detection in simulation. The bounded concentration estimates still missed the local event.
 
 This branch adds three simulations. [Design](protocol.json) was committed at 1ec63e5 before scoring. [Fresh-world implementation lock](evidence/S3/manifest.json) was pushed at 227dfde before S3. The only valid S3 output is [S3_corrected](evidence/S3_corrected). See [clock correction](CORRECTION.md) and the pre-rerun commit f814199. The original release remains unchanged. Only synthetic evidence is included.

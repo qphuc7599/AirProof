@@ -1,5 +1,7 @@
 # AirProof experimental artifact
 
+**Hidden-source concentration study.** [Results and limits](citizen_study/event/RESULTS.md) and [reproduction](citizen_study/event/METHODS.md). On 12 new simulator worlds the separate internal field reached 71.20% mean live local recall. The original AP field stayed unchanged. Delay and precision gates remain open.
+
 **S2 extension.** [Independent hidden-source test and two-sided forcing results](citizen_study/extension/RESULTS.md) and [methods and reproduction](citizen_study/extension/METHODS.md). The internal alarm improved detection in simulation. The bounded concentration estimates still missed the local event.
 
 **Additional paired simulations on this branch** are documented in [citizen_study](citizen_study/README.md), with [findings](citizen_study/RESULTS.md) and the [S3 clock correction](citizen_study/CORRECTION.md). The release description below applies to the historical artifact only.
