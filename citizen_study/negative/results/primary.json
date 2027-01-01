@@ -1,0 +1,88 @@
+{
+  "all_checks": false,
+  "changed_controls": [],
+  "gates": {
+    "estimated_hidden_negative_live": {
+      "absent_fp": true,
+      "absent_fpr": true,
+      "after": false,
+      "alarm": false,
+      "all_detected": true,
+      "delay": false,
+      "field": false,
+      "precision": true,
+      "rmse": true
+    },
+    "estimated_hidden_negative_reconstructed": {
+      "absent_fp": true,
+      "absent_fpr": true,
+      "alarm": false,
+      "all_detected": true,
+      "field": false
+    },
+    "hidden_negative_live": {
+      "absent_fp": true,
+      "absent_fpr": true,
+      "after": false,
+      "alarm": false,
+      "all_detected": true,
+      "delay": false,
+      "field": false,
+      "precision": true,
+      "rmse": true
+    },
+    "hidden_negative_reconstructed": {
+      "absent_fp": true,
+      "absent_fpr": true,
+      "alarm": false,
+      "all_detected": true,
+      "field": false
+    }
+  },
+  "sign_intersection": true,
+  "solver_failure": [],
+  "tests": {
+    "estimated_hidden_negative_live_recall": {
+      "high": 0.5475791569585959,
+      "low": 0.21319068516819972,
+      "mean": 0.38038492106339783,
+      "n_world": 12,
+      "nonzero": 11,
+      "p": 0.00048828125,
+      "wins": 11
+    },
+    "estimated_hidden_negative_live_rmse": {
+      "high": 8.683144133555174,
+      "low": 3.575001840355616,
+      "mean": 6.1290729869553955,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.000244140625,
+      "wins": 12
+    },
+    "hidden_negative_live_recall": {
+      "high": 0.574461708709629,
+      "low": 0.2232287848667771,
+      "mean": 0.39884524678820304,
+      "n_world": 12,
+      "nonzero": 11,
+      "p": 0.00048828125,
+      "wins": 11
+    },
+    "hidden_negative_live_rmse": {
+      "high": 8.496627534787564,
+      "low": 3.5499803349219725,
+      "mean": 6.023303934854768,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.000244140625,
+      "wins": 12
+    }
+  },
+  "upper_fpr": {
+    "estimated_hidden_negative_live": 0.0,
+    "estimated_hidden_negative_reconstructed": 0.0,
+    "hidden_negative_live": 0.0,
+    "hidden_negative_reconstructed": 0.0
+  }
+}
