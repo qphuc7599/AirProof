@@ -1,5 +1,7 @@
 # Citizen sensing under matched information
 
+**S2 and S15 independent check.** [Corrected entrant rule](entrant/RESULTS.md), [earlier halo-only implementation](followup/RESULTS.md) and [reproduction](followup/METHODS.md). On 12 fresh simulated worlds the corrected internal field reached 88.10% local live recall with known background dynamics. Small-source recall improved over H. Delay and collusion targets were missed. The original AP field is unchanged.
+
 **Hidden-source concentration study.** [Results and limits](event/RESULTS.md) and [reproduction](event/METHODS.md). On 12 new simulator worlds the separate internal field reached 71.20% mean live local recall. The original AP field stayed unchanged. Delay and precision gates remain open.
 
 **S2 extension.** [Independent hidden-source test and two-sided forcing results](extension/RESULTS.md) and [methods and reproduction](extension/METHODS.md). The internal alarm improved detection in simulation. The bounded concentration estimates still missed the local event.

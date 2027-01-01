@@ -1,0 +1,375 @@
+{
+  "added_fpr": {
+    "absent_clean": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "n_world": 12,
+      "upper95": 0.0
+    },
+    "absent_negative": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "n_world": 12,
+      "upper95": 0.0
+    },
+    "absent_positive": {
+      "high": 2.1393949177108124e-05,
+      "low": -1.6626491142008316e-06,
+      "mean": 9.865650031453646e-06,
+      "n_world": 12,
+      "upper95": 1.9272118460480982e-05
+    }
+  },
+  "attack": {
+    "absent_positive": {
+      "counts": {
+        "H": {
+          "fp": 0,
+          "hours": 0,
+          "tp": 0
+        },
+        "legacy_margin": {
+          "fp": 0,
+          "hours": 0,
+          "tp": 0
+        },
+        "legacy_witness": {
+          "fp": 75,
+          "hours": 12,
+          "tp": 26
+        },
+        "margin": {
+          "fp": 73,
+          "hours": 9,
+          "tp": 2
+        },
+        "multiscale": {
+          "fp": 199,
+          "hours": 32,
+          "tp": 82
+        },
+        "witness": {
+          "fp": 171,
+          "hours": 28,
+          "tp": 68
+        }
+      },
+      "fp_reduction": null,
+      "paired": {
+        "high": 0.9734492498417993,
+        "low": -13.140115916508465,
+        "mean": -6.083333333333333,
+        "n_world": 12,
+        "nonzero": 5,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "cluster": {
+      "counts": {
+        "H": {
+          "fp": 927,
+          "hours": 89,
+          "tp": 0
+        },
+        "legacy_margin": {
+          "fp": 423,
+          "hours": 41,
+          "tp": 0
+        },
+        "legacy_witness": {
+          "fp": 841,
+          "hours": 88,
+          "tp": 0
+        },
+        "margin": {
+          "fp": 784,
+          "hours": 80,
+          "tp": 0
+        },
+        "multiscale": {
+          "fp": 991,
+          "hours": 110,
+          "tp": 0
+        },
+        "witness": {
+          "fp": 972,
+          "hours": 107,
+          "tp": 0
+        }
+      },
+      "fp_reduction": 0.15426105717367855,
+      "paired": {
+        "high": 24.622495959791966,
+        "low": -0.7891626264586336,
+        "mean": 11.916666666666666,
+        "n_world": 12,
+        "nonzero": 10,
+        "p": 0.0546875,
+        "wins": 8
+      }
+    },
+    "hidden_positive": {
+      "counts": {
+        "H": {
+          "fp": 979,
+          "hours": 294,
+          "tp": 3097
+        },
+        "legacy_margin": {
+          "fp": 703,
+          "hours": 246,
+          "tp": 2668
+        },
+        "legacy_witness": {
+          "fp": 794,
+          "hours": 280,
+          "tp": 2892
+        },
+        "margin": {
+          "fp": 777,
+          "hours": 276,
+          "tp": 2879
+        },
+        "multiscale": {
+          "fp": 939,
+          "hours": 314,
+          "tp": 3023
+        },
+        "witness": {
+          "fp": 907,
+          "hours": 306,
+          "tp": 2997
+        }
+      },
+      "fp_reduction": 0.20633299284984674,
+      "paired": {
+        "high": 38.420324299042385,
+        "low": -4.75365763237572,
+        "mean": 16.833333333333332,
+        "n_world": 12,
+        "nonzero": 10,
+        "p": 0.171875,
+        "wins": 7
+      }
+    },
+    "large_bias": {
+      "counts": {
+        "H": {
+          "fp": 401,
+          "hours": 48,
+          "tp": 0
+        },
+        "legacy_margin": {
+          "fp": 33,
+          "hours": 3,
+          "tp": 0
+        },
+        "legacy_witness": {
+          "fp": 287,
+          "hours": 36,
+          "tp": 20
+        },
+        "margin": {
+          "fp": 240,
+          "hours": 24,
+          "tp": 6
+        },
+        "multiscale": {
+          "fp": 509,
+          "hours": 64,
+          "tp": 33
+        },
+        "witness": {
+          "fp": 450,
+          "hours": 58,
+          "tp": 33
+        }
+      },
+      "fp_reduction": 0.4014962593516209,
+      "paired": {
+        "high": 32.675922011945815,
+        "low": -5.8425886786124845,
+        "mean": 13.416666666666666,
+        "n_world": 12,
+        "nonzero": 11,
+        "p": 0.2744140625,
+        "wins": 7
+      }
+    },
+    "mimic": {
+      "counts": {
+        "H": {
+          "fp": 16,
+          "hours": 2,
+          "tp": 0
+        },
+        "legacy_margin": {
+          "fp": 6,
+          "hours": 1,
+          "tp": 0
+        },
+        "legacy_witness": {
+          "fp": 6,
+          "hours": 1,
+          "tp": 0
+        },
+        "margin": {
+          "fp": 6,
+          "hours": 1,
+          "tp": 0
+        },
+        "multiscale": {
+          "fp": 6,
+          "hours": 1,
+          "tp": 0
+        },
+        "witness": {
+          "fp": 6,
+          "hours": 1,
+          "tp": 0
+        }
+      },
+      "fp_reduction": 0.625,
+      "paired": {
+        "high": 2.6674876334096993,
+        "low": -1.0008209667430328,
+        "mean": 0.8333333333333334,
+        "n_world": 12,
+        "nonzero": 1,
+        "p": 0.5,
+        "wins": 1
+      }
+    }
+  },
+  "co_primary_pass": false,
+  "estimated_windows": 192,
+  "gates": {
+    "alarm_recall": true,
+    "clean_rmse": true,
+    "cluster": false,
+    "field_recall": true,
+    "fpr": true,
+    "large_bias": false,
+    "latency": false,
+    "local_rmse": true,
+    "precision": true,
+    "precision_absent_plus12": null,
+    "precision_plus12": false,
+    "reconstructed": true,
+    "since_exceedance": false,
+    "small": false,
+    "solver": true
+  },
+  "goals": {
+    "alarm_recall": {
+      "high": 0.9338057328368996,
+      "low": 0.8282347153187171,
+      "mean": 0.8810202240778083,
+      "n_world": 12
+    },
+    "clean_precision": {
+      "high": 0.9999131109031634,
+      "low": 0.987614565182757,
+      "mean": 0.9937638380429602,
+      "n_world": 12
+    },
+    "clean_rmse_ratio": 1.0,
+    "field_recall": {
+      "high": 0.9338057328368996,
+      "low": 0.8282347153187171,
+      "mean": 0.8810202240778083,
+      "n_world": 12
+    },
+    "latency": {
+      "high": 6.975346889442696,
+      "low": 4.3579864438906375,
+      "mean": 5.666666666666667,
+      "n_world": 12
+    },
+    "local_rmse_ratio": 0.2766145181407802,
+    "precision_absent_plus12": {
+      "high": 0.03776445105197794,
+      "low": -0.017764451051977943,
+      "mean": 0.01,
+      "n_world": 5
+    },
+    "precision_plus12": {
+      "high": 0.8441881876863874,
+      "low": 0.7493019663992057,
+      "mean": 0.7967450770427965,
+      "n_world": 12
+    },
+    "reconstructed_recall": {
+      "high": 0.9568169354649302,
+      "low": 0.8578335131423444,
+      "mean": 0.9073252243036373,
+      "n_world": 12
+    },
+    "since_exceedance": {
+      "high": 3.584670967518948,
+      "low": 1.0819956991477189,
+      "mean": 2.3333333333333335,
+      "n_world": 12
+    },
+    "small": {
+      "high": 0.5681048315374895,
+      "low": 0.18210174155468956,
+      "mean": 0.3751032865460895,
+      "n_world": 12
+    }
+  },
+  "overall": false,
+  "primary": "margin",
+  "solver_flags": [],
+  "tests": {
+    "clean_gain_vs_H": {
+      "high": 0.13286198391575718,
+      "low": -0.04612912732823211,
+      "mean": 0.043366428293762534,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.072998046875,
+      "wins": 9
+    },
+    "cluster": {
+      "high": 24.622495959791966,
+      "low": -0.7891626264586336,
+      "mean": 11.916666666666666,
+      "n_world": 12,
+      "nonzero": 10,
+      "p": 0.0546875,
+      "wins": 8
+    },
+    "recall": {
+      "high": 0.9338057328368996,
+      "low": 0.8282347153187171,
+      "mean": 0.8810202240778083,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.000244140625,
+      "wins": 12
+    },
+    "retained_plus12": {
+      "high": 296.7329009362557,
+      "low": 204.1004323970776,
+      "mean": 250.41666666666666,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.000244140625,
+      "wins": 12
+    },
+    "small": {
+      "high": 0.4616048170753627,
+      "low": 0.14867792273434913,
+      "mean": 0.3051413699048559,
+      "n_world": 12,
+      "nonzero": 9,
+      "p": 0.001953125,
+      "wins": 9
+    }
+  },
+  "worlds": 12
+}

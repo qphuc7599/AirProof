@@ -1,5 +1,7 @@
 # AirProof experimental artifact
 
+**S2 and S15 independent check.** [Corrected entrant rule](citizen_study/entrant/RESULTS.md), [earlier halo-only implementation](citizen_study/followup/RESULTS.md) and [reproduction](citizen_study/followup/METHODS.md). On 12 fresh simulated worlds the corrected internal field reached 88.10% local live recall with known background dynamics. Small-source recall improved over H. Delay and collusion targets were missed. The original AP field is unchanged.
+
 **Hidden-source concentration study.** [Results and limits](citizen_study/event/RESULTS.md) and [reproduction](citizen_study/event/METHODS.md). On 12 new simulator worlds the separate internal field reached 71.20% mean live local recall. The original AP field stayed unchanged. Delay and precision gates remain open.
 
 **S2 extension.** [Independent hidden-source test and two-sided forcing results](citizen_study/extension/RESULTS.md) and [methods and reproduction](citizen_study/extension/METHODS.md). The internal alarm improved detection in simulation. The bounded concentration estimates still missed the local event.
