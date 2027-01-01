@@ -1,0 +1,184 @@
+{
+  "all_checks": false,
+  "changed_controls": [],
+  "diagnostics": {
+    "cluster_first_live": {
+      "guard": 31,
+      "profile": 120,
+      "sparse": 104
+    },
+    "cluster_first_reconstructed": {
+      "guard": 3,
+      "profile": 72,
+      "sparse": 68
+    },
+    "estimated_cluster_first_live": {
+      "guard": 25,
+      "profile": 80,
+      "sparse": 70
+    },
+    "estimated_cluster_first_reconstructed": {
+      "guard": 2,
+      "profile": 40,
+      "sparse": 30
+    },
+    "estimated_hidden_negative_live": 0.0,
+    "estimated_hidden_negative_reconstructed": 0.0,
+    "estimated_mixed_live": {
+      "guard": 15,
+      "profile": 83,
+      "sparse": 62
+    },
+    "estimated_mixed_reconstructed": {
+      "guard": 6,
+      "profile": 28,
+      "sparse": 40
+    },
+    "estimated_shift_first_live": {
+      "guard": 15,
+      "profile": 77,
+      "sparse": 45
+    },
+    "estimated_shift_first_reconstructed": {
+      "guard": 22,
+      "profile": 22,
+      "sparse": 19
+    },
+    "hidden_negative_live": 0.0,
+    "hidden_negative_reconstructed": 0.0,
+    "mixed_live": {
+      "guard": 0,
+      "profile": 112,
+      "sparse": 72
+    },
+    "mixed_reconstructed": {
+      "guard": 0,
+      "profile": 57,
+      "sparse": 61
+    },
+    "shift_first_live": {
+      "guard": 0,
+      "profile": 115,
+      "sparse": 81
+    },
+    "shift_first_reconstructed": {
+      "guard": 15,
+      "profile": 55,
+      "sparse": 43
+    }
+  },
+  "gates": {
+    "cluster_first_live": {
+      "preserve_mixed": true
+    },
+    "cluster_first_reconstructed": {
+      "preserve_mixed": true
+    },
+    "estimated_cluster_first_live": {
+      "preserve_mixed": true
+    },
+    "estimated_cluster_first_reconstructed": {
+      "preserve_mixed": true
+    },
+    "estimated_hidden_negative_live": {
+      "absent_fp": true,
+      "absent_fpr": true,
+      "after": false,
+      "alarm": false,
+      "all_detected": true,
+      "delay": false,
+      "field": false,
+      "precision": true,
+      "rmse": true
+    },
+    "estimated_hidden_negative_reconstructed": {
+      "absent_fp": true,
+      "absent_fpr": true,
+      "alarm": false,
+      "all_detected": true,
+      "field": false
+    },
+    "estimated_mixed_live": {
+      "preserve_mixed": true
+    },
+    "estimated_mixed_reconstructed": {
+      "preserve_mixed": true
+    },
+    "estimated_shift_first_live": {
+      "preserve_mixed": true
+    },
+    "estimated_shift_first_reconstructed": {
+      "preserve_mixed": false
+    },
+    "hidden_negative_live": {
+      "absent_fp": true,
+      "absent_fpr": true,
+      "after": false,
+      "alarm": false,
+      "all_detected": true,
+      "delay": false,
+      "field": false,
+      "precision": true,
+      "rmse": true
+    },
+    "hidden_negative_reconstructed": {
+      "absent_fp": true,
+      "absent_fpr": true,
+      "alarm": false,
+      "all_detected": true,
+      "field": false
+    },
+    "mixed_live": {
+      "preserve_mixed": true
+    },
+    "mixed_reconstructed": {
+      "preserve_mixed": true
+    },
+    "shift_first_live": {
+      "preserve_mixed": true
+    },
+    "shift_first_reconstructed": {
+      "preserve_mixed": true
+    }
+  },
+  "sign_intersection": true,
+  "solver_failure": [],
+  "tests": {
+    "estimated_hidden_negative_live_recall": {
+      "high": 0.7354007155613211,
+      "low": 0.40016893933329034,
+      "mean": 0.5677848274473057,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.003173828125,
+      "wins": 11
+    },
+    "estimated_hidden_negative_live_rmse": {
+      "high": 13.223646990632764,
+      "low": 6.757535774463074,
+      "mean": 9.990591382547919,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.003173828125,
+      "wins": 11
+    },
+    "hidden_negative_live_recall": {
+      "high": 0.7514461478532314,
+      "low": 0.41163620933848055,
+      "mean": 0.581541178595856,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.000244140625,
+      "wins": 12
+    },
+    "hidden_negative_live_rmse": {
+      "high": 11.848942988875157,
+      "low": 6.300487652842156,
+      "mean": 9.074715320858656,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.000244140625,
+      "wins": 12
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # AirProof experimental artifact
 
+**S2 under downward reporting bias.** [Independent follow-up](citizen_study/guard/RESULTS.md), [method and reproduction](citizen_study/guard/METHODS.md) and [first repair](citizen_study/negative/RESULTS.md). In 12 new simulated worlds with station-estimated dynamics, local live recall under a -12 shift rose from 21.88% to 78.66% and local RMSE fell from 18.29 to 8.30. Pure collusion controls were identical. Source-present false alarms increased and one delayed mixed stress worsened. The original AP solver was unchanged.
+
 **S2 with estimated dynamics.** [Independent results](citizen_study/adaptive/RESULTS.md) and [methods](citizen_study/adaptive/METHODS.md). On the same 12 fresh simulator worlds, verified source recall rose from 27.46% to 85.08%. Clustered false alarms fell from 844 to 128 cell-hours. Confirmation was slower and lost sensitivity under negative bias. The joint acceptance criteria were missed.
 
 **S2 and S15 independent check.** [Corrected entrant rule](citizen_study/entrant/RESULTS.md), [earlier halo-only implementation](citizen_study/followup/RESULTS.md) and [reproduction](citizen_study/followup/METHODS.md). On 12 fresh simulated worlds the corrected internal field reached 88.10% local live recall with known background dynamics. Small-source recall improved over H. Delay and collusion targets were missed. The original AP field is unchanged.
