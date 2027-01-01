@@ -1,0 +1,183 @@
+{
+  "conjunction": false,
+  "failures": [],
+  "gates": {
+    "absent12": null,
+    "absent_clean_upper": true,
+    "absent_negative_upper": true,
+    "absent_positive_upper": true,
+    "alarm": true,
+    "clean": true,
+    "clusterH_alarm": false,
+    "clusterprevious_alarm": false,
+    "delay": false,
+    "estimated": true,
+    "estimated_absent_upper": true,
+    "estimated_recon": false,
+    "field": true,
+    "large_biasH_alarm": true,
+    "local": true,
+    "plus12": true,
+    "precision": true,
+    "recon": false,
+    "since": false,
+    "small": false,
+    "solver": true
+  },
+  "goals": {
+    "absent12": {
+      "high": null,
+      "low": null,
+      "mean": null,
+      "n_world": 0
+    },
+    "absent_clean_upper": 0.0,
+    "absent_negative_upper": 0.0,
+    "absent_positive_upper": 0.0,
+    "alarm": {
+      "high": 0.9419202983952941,
+      "low": 0.7967588669516967,
+      "mean": 0.8693395826734954,
+      "n_world": 12
+    },
+    "clean": 1.0,
+    "clusterH_alarm": 0.845223700120919,
+    "clusterprevious_alarm": 0.8483412322274881,
+    "delay": {
+      "high": 7.878354934213623,
+      "low": 4.621645065786377,
+      "mean": 6.25,
+      "n_world": 12
+    },
+    "estimated": {
+      "high": 0.9280268298829867,
+      "low": 0.7735932390875312,
+      "mean": 0.8508100344852589,
+      "n_world": 12
+    },
+    "estimated_absent_upper": 0.0,
+    "estimated_recon": {
+      "high": 0.9356196645753081,
+      "low": 0.8035058013453842,
+      "mean": 0.8695627329603461,
+      "n_world": 12
+    },
+    "field": {
+      "high": 0.9419202983952941,
+      "low": 0.7967588669516967,
+      "mean": 0.8693395826734954,
+      "n_world": 12
+    },
+    "large_biasH_alarm": 1.0,
+    "local": 0.29149897892488374,
+    "plus12": {
+      "high": 0.9595985686501729,
+      "low": 0.8978437476725984,
+      "mean": 0.9287211581613857,
+      "n_world": 12
+    },
+    "precision": {
+      "high": 0.993908812207702,
+      "low": 0.9761599933433764,
+      "mean": 0.9850344027755392,
+      "n_world": 12
+    },
+    "recon": {
+      "high": 0.9411959081808328,
+      "low": 0.7929310847639031,
+      "mean": 0.8670634964723679,
+      "n_world": 12
+    },
+    "since": {
+      "high": 5.0791828360101725,
+      "low": 1.25415049732316,
+      "mean": 3.1666666666666665,
+      "n_world": 12
+    },
+    "small": {
+      "high": 0.617326315369062,
+      "low": 0.1407944294204436,
+      "mean": 0.3790603723947528,
+      "n_world": 12
+    }
+  },
+  "jobs": 216,
+  "overall": false,
+  "retention": {
+    "vs_AP": {
+      "high": 0.9419202983952941,
+      "low": 0.7967588669516967,
+      "mean": 0.8693395826734954,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.000244140625,
+      "wins": 12
+    },
+    "vs_F": {
+      "high": 334.9054624440065,
+      "low": 197.0945375559935,
+      "mean": 266,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.000244140625,
+      "wins": 12
+    }
+  },
+  "tests": {
+    "clean_H": {
+      "high": 0.094420956897969,
+      "low": -0.03580097139844979,
+      "mean": 0.029309992749759612,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.19384765625,
+      "wins": 8
+    },
+    "cluster_H": {
+      "high": 114.7080255585129,
+      "low": 1.791974441487099,
+      "mean": 58.25,
+      "n_world": 12,
+      "nonzero": 11,
+      "p": 0.005859375,
+      "wins": 10
+    },
+    "cluster_previous": {
+      "high": 120.68220921556124,
+      "low": -1.348875882227908,
+      "mean": 59.666666666666664,
+      "n_world": 12,
+      "nonzero": 9,
+      "p": 0.01953125,
+      "wins": 8
+    },
+    "est_previous": {
+      "high": 0.7768570033744313,
+      "low": 0.37559276651079965,
+      "mean": 0.5762248849426155,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.003173828125,
+      "wins": 11
+    },
+    "est_public": {
+      "high": 16.019984934249344,
+      "low": 12.30597923306259,
+      "mean": 14.162982083655967,
+      "n_world": 12,
+      "nonzero": 12,
+      "p": 0.000244140625,
+      "wins": 12
+    },
+    "small_H": {
+      "high": 0.43019132999300264,
+      "low": 0.04119300306009127,
+      "mean": 0.23569216652654695,
+      "n_world": 12,
+      "nonzero": 9,
+      "p": 0.001953125,
+      "wins": 9
+    }
+  },
+  "worlds": 12
+}

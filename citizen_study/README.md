@@ -1,5 +1,7 @@
 # Citizen sensing under matched information
 
+**S2 with estimated dynamics.** [Independent results](adaptive/RESULTS.md) and [methods](adaptive/METHODS.md). On the same 12 fresh simulator worlds, verified source recall rose from 27.46% to 85.08%. Clustered false alarms fell from 844 to 128 cell-hours. Confirmation was slower and lost sensitivity under negative bias. The joint acceptance criteria were missed.
+
 **S2 and S15 independent check.** [Corrected entrant rule](entrant/RESULTS.md), [earlier halo-only implementation](followup/RESULTS.md) and [reproduction](followup/METHODS.md). On 12 fresh simulated worlds the corrected internal field reached 88.10% local live recall with known background dynamics. Small-source recall improved over H. Delay and collusion targets were missed. The original AP field is unchanged.
 
 **Hidden-source concentration study.** [Results and limits](event/RESULTS.md) and [reproduction](event/METHODS.md). On 12 new simulator worlds the separate internal field reached 71.20% mean live local recall. The original AP field stayed unchanged. Delay and precision gates remain open.
